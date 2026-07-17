@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+
+# Ignore dataset
+data
+data/AIML Dataset.csv
